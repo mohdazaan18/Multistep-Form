@@ -8,154 +8,170 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Form</title>
 </head>
-<body class="min-h-screen w-screen bg-magnolia">
-  <div class="flex flex-col items-center justify-center">
-    <div class="bg-[url('/images/bg-sidebar-mobile.svg')] bg-cover bg-center w-screen h-40">
-      <div id="content-container" class="flex flex-col items-center justify-center gap-2 mt-4">
+<body class="min-h-screen w-screen bg-magnolia md:flex md:items-center md:justify-center">
+  <div class="flex flex-col items-center justify-center md:w-[80%] md:flex-row md:bg-white md:h-150 md:rounded-xl md:justify-center md:items-center md:p-4 md:gap-10">
+    <div class="bg-[url('/images/bg-sidebar-mobile.svg')] bg-cover bg-center w-screen h-40 md:w-[45%] md:h-full md:bg-[url('/images/bg-sidebar-desktop.svg')] md:rounded-xl">
+      <div id="content-container" class="flex flex-col items-center justify-center gap-2 mt-4 md:items-start md:px-8">
         <div>
-          <ul class="flex gap-4 justify-center items-center pt-5">
-            <li class="rounded-3xl active bg-lightblue text-marine w-7 h-7 text-sm font-bold flex justify-center items-center"><a href="">1</a></li>
-            <li class="rounded-3xl border-[0.5px] box-border text-white w-7 h-7 text-sm font-bold flex justify-center items-center"><a href="">2</a></li>
-            <li class="rounded-3xl border-[0.5px] box-border text-white w-7 h-7 text-sm font-bold flex justify-center items-center"><a href="">3</a></li>
-            <li class="rounded-3xl border-[0.5px] box-border text-white w-7 h-7 text-sm font-bold flex justify-center items-center"><a href="">4</a></li>
+          <ul class="flex gap-4 justify-center items-center pt-5 md:flex-col md:items-start md:gap-8">
+            <li class="flex items-center justify-center gap-4"><a href="" class="rounded-3xl active bg-lightblue text-marine w-8 h-8 text-sm font-bold flex justify-center items-center">1</a> <div class="hidden md:flex md:flex-col"><p class="text-xs text-lightgray">STEP 1</p><p class="font-bold text-white tracking-wider">YOUR INFO</p></div></li>
+            <li class="flex items-center justify-center gap-4"><a href="" class="rounded-3xl border box-border text-white w-8 h-8 text-sm font-bold flex justify-center items-center">2</a> <div class="hidden md:flex md:flex-col"><p class="text-xs text-lightgray">STEP 2</p><p class="font-bold text-white tracking-wider">SELECT PLAN</p></div></li>
+            <li class="flex items-center justify-center gap-4"><a href="" class="rounded-3xl border box-border text-white w-8 h-8 text-sm font-bold flex justify-center items-center">3</a> <div class="hidden md:flex md:flex-col"><p class="text-xs text-lightgray">STEP 3</p><p class="font-bold text-white tracking-wider">ADD-ONS</p></div></li>
+            <li class="flex items-center justify-center gap-4"><a href="" class="rounded-3xl border box-border text-white w-8 h-8 text-sm font-bold flex justify-center items-center">4</a> <div class="hidden md:flex md:flex-col"><p class="text-xs text-lightgray">STEP 4</p><p class="font-bold text-white tracking-wider">SUMMARY</p></div></li>    
           </ul>
         </div>
-        <div id="page-content-1" class="w-[90%] bg-white mt-5 rounded-lg p-6 hidden"> 
-        <p class="font-extrabold text-2xl text-marine">Personal Info</p>
-        <p class="font-semibold text-md text-coolgray">Please provide your name, email address, and phone number.</p>
-        <form class="space-y-2">
-          <label for="name" class="text-xs text-marine font-semibold">Name</label>
-          <input type="text" id="name" placeholder="e.g. Stephen King" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border">
-          <label for="email" class="text-xs text-marine font-semibold">Email Address</label>
-          <input type="email" id="email" placeholder="e.g. stephenking@lorem.com" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border">
-          <label for="phone" class="text-xs text-marine font-semibold">Phone Number</label>
-          <input type="tel" id="phone" placeholder="e.g. +1 234 567 890" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border">
-        </form>
-        </div>
-        <div id="page-content-2" class="w-[90%] bg-white mt-5 rounded-lg p-6 hidden"> 
-        <p class="font-extrabold text-2xl text-marine">Select your plan</p>
-        <p class="font-semibold text-md text-coolgray">You have the option of monthly or yearly billing.</p>
-        <div id="containerStep2">
-          <div id="checkboxContainer" class="flex flex-col gap-3 mt-2">
-            <label class="flex flex-col" id="#arcade">
-              <input type="checkbox" class="peer hidden">
-              <div id="planBox" class="p-3 flex gap-3 border border-lightgray rounded-lg peer-checked:border-purplish peer-checked:bg-magnolia">
-              <img src="./images/icon-arcade.svg" alt="">
-              <div id="plan">
-                <p class="text-marine font-bold">Arcade</p>
-                <p class="text-sm text-coolgray font-semibold">$9/mo</p>
-              </div>
-              </div>
-            </label>
-            <label class="flex flex-col" id="#advanced">
-              <input type="checkbox" class="peer hidden">
-              <div id="planBox" class="p-3 flex gap-3 border border-lightgray rounded-lg peer-checked:border-purplish peer-checked:bg-magnolia">
-              <img src="./images/icon-advanced.svg" alt="">
-              <div id="plan">
-                <p class="text-marine font-bold">Advanced</p>
-                <p class="text-sm text-coolgray font-semibold">$12/mo</p>
-              </div>
-              </div>
-            </label>
-            <label class="flex flex-col" id="#pro">
-              <input type="checkbox" class="peer hidden">
-              <div id="planBox" class="p-3 flex gap-3 border border-lightgray rounded-lg peer-checked:border-purplish peer-checked:bg-magnolia">
-              <img src="./images/icon-pro.svg" alt="">
-              <div id="plan">
-                <p class="text-marine font-bold">Pro</p>
-                <p class="text-sm text-coolgray font-semibold">$15/mo</p>
-              </div>
-              </div>
-            </label>
+      </div>
+      </div>
+      <div id="page-content-1" class="hidden w-[90%] bg-white  rounded-lg p-6 flex-col gap-3 md:mt-0 md:h-full md:pr-20"> 
+      <p class="font-extrabold text-2xl text-marine md:text-4xl">Personal Info</p>
+      <p class="font-semibold text-base text-coolgray">Please provide your name, email address, and phone number.</p>
+      <form class="space-y-2 md:space-y-6 md:mt-4">
+        <label for="name" class="text-xs text-marine font-semibold md:text-base">Name</label>
+        <input type="text" id="name" placeholder="e.g. Stephen King" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border md:h-14 md:mt-1 md:placeholder:text-base">
+        <label for="email" class="text-xs text-marine font-semibold md:text-base">Email Address</label>
+        <input type="email" id="email" placeholder="e.g. stephenking@lorem.com" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border md:h-14 md:mt-1 md:placeholder:text-base">
+        <label for="phone" class="text-xs text-marine font-semibold md:text-base">Phone Number</label>
+        <input type="tel" id="phone" placeholder="e.g. +1 234 567 890" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border md:h-14 md:mt-1 md:placeholder:text-base">
+      </form>
+      <div class="hidden md:flex md:justify-end md:items-end md:mt-14">
+      <a href="" class="hidden md:flex md:w-30 md:h-12 md:bg-marine md:text-magnolia md:justify-center md:items-center md:text-sm md:font-semibold md:rounded-lg">Next Step</a>
+      </div>
+      </div>
+      <div id="page-content-2" class="hidden w-[90%] -mt-15 bg-white rounded-lg p-6 flex-col gap-3 md:mt-2 md:h-full md:pr-20"> 
+      <p class="font-extrabold text-2xl text-marine md:text-4xl">Select your plan</p>
+      <p class="font-semibold text-base text-coolgray">You have the option of monthly or yearly billing.</p>
+      <div id="containerStep2">
+        <div id="checkboxContainer" class="flex flex-col gap-3 mt-2 md:flex-row md:gap-6 md:mb-4 md:mt-4">
+          <label class="flex flex-col" id="#arcade">
+            <input type="checkbox" class="peer hidden">
+            <div id="planBox" class="p-3 flex gap-3 border border-lightgray rounded-lg peer-checked:border-purplish peer-checked:bg-magnolia md:flex-col md:justify-between md:pr-22 md:gap-8">
+            <img src="./images/icon-arcade.svg" alt="" class="md:w-auto md:h-12">
+            <div id="plan">
+              <p class="text-marine font-bold">Arcade</p>
+              <p class="text-sm text-coolgray font-semibold">$9/mo</p>
             </div>
-          </div>
-          <div id="switchContainer" class="bg-magnolia rounded-lg h-10 flex items-center justify-center gap-4 mt-2">
-            <span class="text-marine text-sm font-bold">Monthly</span>
-            <label class="relative">
-              <input type="checkbox" class="peer hidden">
-              <div class="bg-marine h-5 w-9 rounded-3xl"></div>
-              <div class="absolute rounded-3xl left-1 top-1 bg-white h-3 w-3 peer-checked:translate-x-4 transition-all peer-checked:transition-all"></div>
-            </label>
-            <span class="text-marine text-sm font-bold">Yearly</span>
-          </div>
-        </div>
-        <div id="page-content-3" class="w-[90%] bg-white mt-5 rounded-lg p-6 hidden"> 
-        <p class="font-extrabold text-2xl text-marine">Pick add-ons</p>
-        <p class="font-semibold text-md text-coolgray">Add-ons help enhance your gaming experience.</p>
-        <label class="relative flex justify-start items-center gap-3 border p-3 rounded-lg border-lightgray has-checked:bg-magnolia has-checked:border-purplish">
-          <input type="checkbox" class="peer hidden">
-          <div class="w-5 h-5 relative bg-white border border-lightgray flex items-center justify-center rounded peer-checked:bg-purplish">
-            <img src="/images/icon-checkmark.svg" alt="checkmark" class="w-3 h-3 peer-checked:opacity-100">
-          </div>
-          <div id="addOns">
-            <p class="text-marine font-bold text-sm">Online service</p>
-            <p class="text-coolgray text-xs font-semibold">Access to multiplayer games</p>
-          </div>
-          <p class="text-xs text-purplish font-semibold absolute right-4">+$1/mo</p>
-        </label>
-        <label class="relative flex justify-start items-center gap-3 border p-3 rounded-lg border-lightgray has-checked:bg-magnolia has-checked:border-purplish">
-          <input type="checkbox" class="peer hidden">
-          <div class="w-5 h-5 relative bg-white border border-lightgray flex items-center justify-center rounded peer-checked:bg-purplish">
-            <img src="/images/icon-checkmark.svg" alt="checkmark" class="w-3 h-3 peer-checked:opacity-100">
-          </div>
-          <div id="addOns">
-            <p class="text-marine font-bold text-sm">Larger storage</p>
-            <p class="text-coolgray text-xs font-semibold">Extra 1TB of cloud save</p>
-          </div>
-          <p class="text-xs text-purplish font-semibold absolute right-4">+$2/mo</p>
-        </label>
-        <label class="relative flex justify-start items-center gap-3 border p-3 rounded-lg border-lightgray has-checked:bg-magnolia has-checked:border-purplish">
-          <input type="checkbox" class="peer hidden">
-          <div class="w-5 h-5 relative bg-white border border-lightgray flex items-center justify-center rounded peer-checked:bg-purplish">
-            <img src="/images/icon-checkmark.svg" alt="checkmark" class="w-3 h-3 peer-checked:opacity-100">
-          </div>
-          <div id="addOns">
-            <p class="text-marine font-bold text-sm">Customizable profile</p>
-            <p class="text-coolgray text-xs font-semibold">Custom theme on your profile</p>
-          </div>
-          <p class="text-xs text-purplish font-semibold absolute right-4">+$2/mo</p>
-        </label>
-        </div>
-        <div id="page-content-4" class="w-[90%] bg-white mt-5 rounded-lg p-6 hidden"> 
-        <p class="font-extrabold text-2xl text-marine">Finishing up</p>
-        <p class="font-semibold text-md text-coolgray">Double-check everything looks OK before confirming.</p>
-        <div id="totalContainer">
-        <div id="finishContainer" class="bg-magnolia p-4 space-y-2 rounded-lg">
-          <div class="flex justify-between items-center border-b pb-2 border-lightgray">
-            <div>
-              <p class="text-marine font-bold text-sm">Arcade(Monthly)</p>
-              <a href="" class="text-coolgray font-semibold text-sm underline decoration-2">Change</a>
             </div>
-            <p class="font-bold text-sm text-marine">$9/mo</p>
-          </div> 
-          <div class="flex justify-between items-center">
-            <div>
-              <p class="text-coolgray text-sm font-semibold">Online Service</p>
+          </label>
+          <label class="flex flex-col" id="#advanced">
+            <input type="checkbox" class="peer hidden">
+            <div id="planBox" class="p-3 flex gap-3 border border-lightgray rounded-lg peer-checked:border-purplish peer-checked:bg-magnolia md:flex-col md:justify-between md:pr-18 md:gap-8">
+            <img src="./images/icon-advanced.svg" alt="" class="md:w-auto md:h-12 md:-ml-3">
+            <div id="plan">
+              <p class="text-marine font-bold">Advanced</p>
+              <p class="text-sm text-coolgray font-semibold">$12/mo</p>
             </div>
-            <p class="text-marine text-sm font-semibold">+$1/mo</p>
-          </div> 
-          <div class="flex justify-between items-center">
-            <div>
-              <p class="text-coolgray text-sm font-semibold">Larger Storage</p>
             </div>
-            <p class="text-marine text-sm font-semibold">+$2/mo</p>
-          </div> 
+          </label>
+          <label class="flex flex-col" id="#pro">
+            <input type="checkbox" class="peer hidden">
+            <div id="planBox" class="p-3 flex gap-3 border border-lightgray rounded-lg peer-checked:border-purplish peer-checked:bg-magnolia md:flex-col md:justify-between md:pr-22 md:gap-8">
+            <img src="./images/icon-pro.svg" alt="" class="md:w-auto md:h-12">
+            <div id="plan">
+              <p class="text-marine font-bold">Pro</p>
+              <p class="text-sm text-coolgray font-semibold">$15/mo</p>
+            </div>
+            </div>
+          </label>
+          </div>
         </div>
-        <div class="flex justify-between items-center px-4 pt-4">
-          <p class="text-coolgray text-sm font-semibold">Total (per month)</p>
-          <p class="text-purplish text-md font-bold">+$12/mo</p>
+        <div id="switchContainer" class="bg-magnolia rounded-lg h-10 flex items-center justify-center gap-4 mt-2">
+          <span class="text-marine text-sm font-bold">Monthly</span>
+          <label class="relative">
+            <input type="checkbox" class="peer hidden">
+            <div class="bg-marine h-5 w-9 rounded-3xl"></div>
+            <div class="absolute rounded-3xl left-1 top-1 bg-white h-3 w-3 peer-checked:translate-x-4 transition-all peer-checked:transition-all"></div>
+          </label>
+          <span class="text-marine text-sm font-bold">Yearly</span>
         </div>
-        </div>
-        </div>
-        <div id="page-content-5" class="w-[90%] bg-white mt-5 rounded-lg p-4 py-16 gap-4 flex flex-col justify-center items-center"> 
-          <img src="/images/icon-thank-you.svg" alt="thanks" class="w-14 h-14">
-          <p class="text-center text-marine font-extrabold text-2xl">Thank you!</p>
-          <p class="text-center text-coolgray font-semibold">Thanks for confirming your subscription! We hope you have fun using our platform. If you ever need support, please feel free to email us at support@loremgaming.com.</p>
+        <div class="hidden md:flex md:justify-between md:items-center md:mt-34">
+          <a href="" class="w-16 h-10 text-coolgray flex justify-center items-center text-sm font-bold rounded">Go Back</a>
+          <a href="" class="hidden md:flex md:w-30 md:h-12 md:bg-marine md:text-magnolia md:justify-center md:items-center md:text-sm md:font-semibold md:rounded-lg">Next Step</a>
         </div>
       </div>
+      <div id="page-content-3" class="hidden w-[90%] -mt-15 bg-white rounded-lg p-6 flex-col gap-3 md:mt-2 md:h-full md:pr-20 md:gap-4"> 
+      <p class="font-extrabold text-2xl text-marine md:text-4xl">Pick add-ons</p>
+      <p class="font-semibold text-base text-coolgray">Add-ons help enhance your gaming experience.</p>
+      <label class="relative flex justify-start items-center gap-3 border p-3 rounded-lg border-lightgray has-checked:bg-magnolia has-checked:border-purplish md:mt-5">
+        <input type="checkbox" class="peer hidden">
+        <div class="w-5 h-5 relative bg-white border border-lightgray flex items-center justify-center rounded peer-checked:bg-purplish">
+          <img src="/images/icon-checkmark.svg" alt="checkmark" class="w-3 h-3 peer-checked:opacity-100">
+        </div>
+        <div id="addOns">
+          <p class="text-marine font-bold text-sm">Online service</p>
+          <p class="text-coolgray text-xs font-semibold">Access to multiplayer games</p>
+        </div>
+        <p class="text-xs text-purplish font-semibold absolute right-4">+$1/mo</p>
+      </label>
+      <label class="relative flex justify-start items-center gap-3 border p-3 rounded-lg border-lightgray has-checked:bg-magnolia has-checked:border-purplish">
+        <input type="checkbox" class="peer hidden">
+        <div class="w-5 h-5 relative bg-white border border-lightgray flex items-center justify-center rounded peer-checked:bg-purplish">
+          <img src="/images/icon-checkmark.svg" alt="checkmark" class="w-3 h-3 peer-checked:opacity-100">
+        </div>
+        <div id="addOns">
+          <p class="text-marine font-bold text-sm">Larger storage</p>
+          <p class="text-coolgray text-xs font-semibold">Extra 1TB of cloud save</p>
+        </div>
+        <p class="text-xs text-purplish font-semibold absolute right-4">+$2/mo</p>
+      </label>
+      <label class="relative flex justify-start items-center gap-3 border p-3 rounded-lg border-lightgray has-checked:bg-magnolia has-checked:border-purplish">
+        <input type="checkbox" class="peer hidden">
+        <div class="w-5 h-5 relative bg-white border border-lightgray flex items-center justify-center rounded peer-checked:bg-purplish">
+          <img src="/images/icon-checkmark.svg" alt="checkmark" class="w-3 h-3 peer-checked:opacity-100">
+        </div>
+        <div id="addOns">
+          <p class="text-marine font-bold text-sm">Customizable profile</p>
+          <p class="text-coolgray text-xs font-semibold">Custom theme on your profile</p>
+        </div>
+        <p class="text-xs text-purplish font-semibold absolute right-4">+$2/mo</p>
+      </label>
+      <div class="hidden md:flex md:justify-between md:items-center md:mt-30">
+          <a href="" class="w-16 h-10 text-coolgray flex justify-center items-center text-sm font-bold rounded">Go Back</a>
+          <a href="" class="hidden md:flex md:w-30 md:h-12 md:bg-marine md:text-magnolia md:justify-center md:items-center md:text-sm md:font-semibold md:rounded-lg">Next Step</a>
+      </div>
+      </div>
+      <div id="page-content-4" class="hidden w-[90%] -mt-15 bg-white rounded-lg p-6 flex-col gap-3 md:mt-2 md:h-full md:pr-20 md:gap-4"> 
+      <p class="font-extrabold text-2xl text-marine md:text-4xl">Finishing up</p>
+      <p class="font-semibold text-base text-coolgray">Double-check everything looks OK before confirming.</p>
+      <div id="totalContainer" class="md:mt-6">
+      <div id="finishContainer" class="bg-magnolia p-4 space-y-2 rounded-lg md:space-y-5">
+        <div class="flex justify-between items-center border-b pb-2 border-lightgray">
+          <div>
+            <p class="text-marine font-bold text-sm">Arcade(Monthly)</p>
+            <a href="" class="text-coolgray font-semibold text-sm underline decoration-2">Change</a>
+          </div>
+          <p class="font-bold text-sm text-marine">$9/mo</p>
+        </div> 
+        <div class="flex justify-between items-center">
+          <div>
+            <p class="text-coolgray text-sm font-semibold">Online Service</p>
+          </div>
+          <p class="text-marine text-sm font-semibold">+$1/mo</p>
+        </div> 
+        <div class="flex justify-between items-center">
+          <div>
+            <p class="text-coolgray text-sm font-semibold">Larger Storage</p>
+          </div>
+          <p class="text-marine text-sm font-semibold">+$2/mo</p>
+        </div> 
+      </div>
+      <div class="flex justify-between items-center px-4 pt-4 md:mt-2">
+        <p class="text-coolgray text-sm font-semibold">Total (per month)</p>
+        <p class="text-purplish text-base font-bold">+$12/mo</p>
+      </div>
+      </div>
+      <div class="hidden md:flex md:justify-between md:items-center md:mt-30">
+          <a href="" class="w-16 h-10 text-coolgray flex justify-center items-center text-sm font-bold rounded">Go Back</a>
+          <a href="" class="hidden md:flex md:w-30 md:h-12 md:bg-purplish md:text-magnolia md:justify-center md:items-center md:text-sm md:font-semibold md:rounded-lg">Confirm</a>
+      </div>
+      </div>
+      <div id="page-content-5" class="w-[90%] -mt-15 bg-white rounded-lg p-4 py-16 gap-4 flex flex-col justify-center items-center md:gap-6 md:px-16"> 
+        <img src="/images/icon-thank-you.svg" alt="thanks" class="w-14 h-14 md:w-20 md:h-20">
+        <p class="text-center text-marine font-extrabold text-2xl md:text-3xl">Thank you!</p>
+        <p class="text-center text-coolgray font-semibold">Thanks for confirming your subscription! We hope you have fun using our platform. If you ever need support, please feel free to email us at support@loremgaming.com.</p>
+      </div>
     </div>
-  </div>
-  <footer class="fixed bottom-0 h-18 w-screen bg-white flex justify-between items-center px-4">
+
+  <footer class="fixed bottom-0 h-18 w-screen bg-white flex justify-between items-center px-4 md:hidden">
     <a href="" class="w-16 h-10 text-coolgray flex justify-center items-center text-sm font-bold rounded">Go Back</a>
     <a href="" class="hidden w-24 h-10 bg-marine text-magnolia justify-center items-center text-sm font-semibold rounded">Next Step</a>
     <a href="" class="w-24 h-10 bg-purplish text-magnolia flex justify-center items-center text-sm font-semibold rounded">Confirm</a>
