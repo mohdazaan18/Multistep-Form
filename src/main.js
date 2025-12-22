@@ -206,9 +206,9 @@ function updateSummary(){
     <div class="flex justify-between items-center border-b pb-2 border-lightgray">
           <div>
             <p class="text-marine font-bold text-sm">${formData.plan}(${textDuration})</p>
-            <a id="change-duration" href="" class="text-coolgray font-semibold text-sm underline decoration-2">Change</a>
+            <a id="change-duration" href="" class="text-coolgray font-semibold text-sm underline decoration-2 hover:text-purplish hover:decoration-purplish">Change</a>
           </div>
-          <p class="font-bold text-sm text-marine">${formData.price}/${short}</p>
+          <p class="font-bold text-sm text-marine">$${formData.price}/${short}</p>
     </div>`;
 
     const addOnNames = {online : "Online service", storage : "Larger Storage", profile : "Customizable profile"};
@@ -221,7 +221,7 @@ function updateSummary(){
           <div>
             <p class="text-coolgray text-sm font-semibold">${addOnNames[a]}</p>
           </div>
-          <p class="text-marine text-sm font-semibold">+$${addOnPrice}/${short}</p>
+          <p class="text-marine text-xs font-semibold">+$${addOnPrice}/${short}</p>
         </div>`
     });
 
