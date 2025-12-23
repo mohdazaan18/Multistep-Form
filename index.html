@@ -26,15 +26,29 @@
       <p class="font-extrabold text-2xl text-marine md:text-4xl">Personal Info</p>
       <p class="font-semibold text-base text-coolgray">Please provide your name, email address, and phone number.</p>
       <form class="space-y-2 md:space-y-6 md:mt-4">
-        <label for="name" class="text-xs text-marine font-semibold md:text-base">Name</label>
-        <span class="hidden float-right m-0 font-semibold text-strawberry">This field is required</span>
-        <input type="text" id="name" placeholder="e.g. Stephen King" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border md:h-14 md:mt-1 md:placeholder:text-base">
+        <div class="fieldContainer">
+          <div class="flex justify-between items-center">
+            <label for="name" class="text-xs text-marine font-semibold md:text-base">Name</label>
+            <span class="hidden float-right m-0 font-semibold text-strawberry">This field is required</span>
+          </div>
+            <input type="text" id="name" placeholder="e.g. Stephen King" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border md:h-14 md:mt-1 md:placeholder:text-base">
+        </div>
+        <div class="fieldContainer">
+          <div class="flex justify-between items-center">
         <label for="email" class="text-xs text-marine font-semibold md:text-base">Email Address</label>
         <span class="hidden float-right m-0 font-semibold text-strawberry">This field is required</span>
+        <span class="err hidden float-right m-0 font-semibold text-strawberry">Enter valid e-mail</span>
+        </div>
         <input type="email" id="email" placeholder="e.g. stephenking@lorem.com" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border md:h-14 md:mt-1 md:placeholder:text-base">
+        </div>
+        <div class="fieldContainer">
+        <div class="flex justify-between items-center">
         <label for="phone" class="text-xs text-marine font-semibold md:text-base">Phone Number</label>
         <span class="hidden float-right m-0 font-semibold text-strawberry">This field is required</span>
+        <span class="err hidden float-right m-0 font-semibold text-strawberry">Enter correct phone number</span>
+        </div>
         <input type="tel" id="phone" placeholder="e.g. +1 234 567 890" class="placeholder:font-semibold placeholder-coolgray placeholder:pl-3 placeholder:text-sm border-lightgray h-10 block w-full rounded border md:h-14 md:mt-1 md:placeholder:text-base">
+        </div>
       </form>
       <div class="hidden md:flex md:justify-end md:items-end md:mt-14">
         <a href="" class="next-step hidden md:flex md:w-30 md:h-12 md:bg-marine md:text-magnolia md:justify-center md:items-center md:text-sm md:font-semibold md:rounded-lg">Next Step</a>

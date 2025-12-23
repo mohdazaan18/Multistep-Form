@@ -83,25 +83,47 @@ function render(){
 //     s.addEventListener('click', changeStep);
 // })
 
+function isValidEmail(email) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+function isValidTel(tel) {
+    return /^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$/.test(tel);
+}
+
 function validateInputs(){
-    // const page1 = document.querySelector('[data-page="1"]');
+    const errorsSpan = document.querySelectorAll('.err');
     const inputs = document.querySelectorAll('#page-content-1 input');
     let isVal = true;
 
     inputs.forEach(i => {
-        const errMsg = i.previousElementSibling;
+        const parent = i.parentElement;
+
+        const reqMsg = parent.querySelector('span:not(.err)');
+        const invalidMsg = parent.querySelector('span.err');
+
+        [reqMsg, invalidMsg].forEach(s => s?.classList.add('hidden'));
+        i.classList.remove('border-strawberry');
+
         if(i.value.trim() === ""){
             isVal = false;
-            errMsg.classList.remove('hidden');
+            reqMsg.classList.remove('hidden');
             i.classList.add('border-strawberry');
         }
         else {
-            errMsg.classList.add('hidden');
-            i.classList.remove('border-strawberry');
+            if(i.type === "email" && !isValidEmail(i.value)){
+                isVal = false;
+                invalidMsg.classList.remove('hidden');
+                i.classList.add('border-strawberry');
+            }
+            if(i.type === "tel" && !isValidTel(i.value)){
+                isVal = false;
+                invalidMsg.classList.remove('hidden');
+                i.classList.add('border-strawberry');
+            }
         }
-    })
+    });
     return isVal;
-
 }
 
 function nextPage(e){
